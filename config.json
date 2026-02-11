@@ -1,0 +1,102 @@
+{
+  "business_name": "Dave's Plumbing",
+  "tagline": "Newtown & Inner West",
+  "owner_name": "Dave",
+  "phone": "0412 345 678",
+  "email": "dave@davesplumbing.com.au",
+  "suburb": "Newtown",
+  "areas": [
+    "Newtown",
+    "Enmore",
+    "Marrickville",
+    "Stanmore",
+    "Erskineville",
+    "St Peters",
+    "Tempe"
+  ],
+  "trade": "Plumber",
+  "trade_lowercase": "plumber",
+  "years_experience": 12,
+  "licence_number": "123456C",
+  "abn": "12 345 678 901",
+  "accent_color": "#1FEEA3",
+  "accent_hover": "#17cc8a",
+  "hero_headline": "Your local plumber in <span class='highlight'>Newtown</span>",
+  "hero_description": "Blocked drains, leaking taps, hot water — sorted. Been servicing the Inner West for 12 years. No callout fee for Newtown, Enmore & Marrickville.",
+  "services": [
+    {
+      "icon": "🔧",
+      "title": "Blocked Drains",
+      "description": "CCTV drain inspection, jet blasting, tree root removal. Same day in most cases."
+    },
+    {
+      "icon": "🚿",
+      "title": "Hot Water",
+      "description": "Repairs & replacements. Gas, electric, solar — all brands. Usually done in one visit."
+    },
+    {
+      "icon": "🚽",
+      "title": "General Plumbing",
+      "description": "Leaking taps, toilet repairs, burst pipes, gas fitting. The everyday stuff."
+    },
+    {
+      "icon": "🏠",
+      "title": "Renovations",
+      "description": "Bathroom & kitchen rough-ins and fit-offs. Happy to work with your builder."
+    }
+  ],
+  "about_text": [
+    "Licensed plumber (Lic. #123456C). Born and raised in Newtown. Started out apprenticing with his old man and went solo in 2014.",
+    "Dave lives five minutes from King St, so he's usually at your door within the hour. He shows up on time, cleans up after himself, and won't charge you for a job that takes ten minutes."
+  ],
+  "selling_points": [
+    "Fully licensed & insured",
+    "No callout fee (Inner West)",
+    "Same-day emergency service",
+    "Upfront pricing — no surprises"
+  ],
+  "reviews": [
+    {
+      "text": "Dave came out on a Sunday arvo when our hot water died. Had it sorted in under two hours. Legend.",
+      "author": "Sarah M.",
+      "location": "Enmore"
+    },
+    {
+      "text": "Really fair pricing. Other blokes quoted me double for the same job. Dave's my go-to now.",
+      "author": "Tom K.",
+      "location": "Marrickville"
+    },
+    {
+      "text": "Fixed a leak that two other plumbers couldn't figure out. Actually knew what he was doing.",
+      "author": "Jess L.",
+      "location": "Newtown"
+    }
+  ],
+  "meta_title": "Dave's Plumbing — Newtown & Inner West Sydney",
+  "meta_description": "Reliable plumber in Newtown, Enmore, Marrickville & the Inner West. Emergency callouts, blocked drains, hot water repairs. Call Dave on 0412 345 678.",
+  "images": {
+    "hero": "images/hero.jpg",
+    "about": "images/about.jpg"
+  },
+  "form_action": "https://formspree.io/f/YOUR_FORM_ID",
+  "google_reviews_url": "#",
+  "quote_questions": [
+    {
+      "label": "What do you need?",
+      "options": [
+        "Emergency Repair",
+        "New Installation",
+        "Maintenance / Service",
+        "Not Sure"
+      ]
+    },
+    {
+      "label": "How urgent is it?",
+      "options": [
+        "Immediately (Emergency)",
+        "This Week",
+        "flexible"
+      ]
+    }
+  ]
+}
